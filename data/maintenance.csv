@@ -1,0 +1,204 @@
+maintenance_id,tower_id,maintenance_date,maintenance_type,cost,status
+M00001,T0002,2026-01-03,Hardware Repair,12577,Pending
+M00002,T0003,2026-01-27,Preventive,26355,Completed
+M00003,T0008,2026-01-02,Preventive,5668,Completed
+M00004,T0009,2026-03-25,Power Repair,34168,Completed
+M00005,T0010,2026-01-19,Hardware Repair,9478,Pending
+M00006,T0014,2026-01-05,Capacity Upgrade,37320,Completed
+M00007,T0017,2026-03-11,Capacity Upgrade,21332,Completed
+M00008,T0018,2026-02-17,Power Repair,13338,Completed
+M00009,T0020,2026-02-13,Software Update,41984,Pending
+M00010,T0021,2026-01-19,Power Repair,44246,Pending
+M00011,T0024,2026-01-24,Capacity Upgrade,18720,Completed
+M00012,T0026,2026-01-04,Software Update,19685,Pending
+M00013,T0030,2026-02-02,Power Repair,44850,Pending
+M00014,T0032,2026-03-17,Power Repair,22430,Completed
+M00015,T0033,2026-03-26,Capacity Upgrade,9777,Pending
+M00016,T0035,2026-01-01,Power Repair,31283,Completed
+M00017,T0039,2026-02-26,Power Repair,41478,Pending
+M00018,T0046,2026-02-17,Hardware Repair,32880,Pending
+M00019,T0047,2026-01-25,Power Repair,24526,Completed
+M00020,T0057,2026-03-02,Software Update,39456,Completed
+M00021,T0058,2026-03-05,Preventive,37143,Completed
+M00022,T0059,2026-03-09,Preventive,42407,Completed
+M00023,T0061,2026-01-21,Preventive,35420,Completed
+M00024,T0062,2026-03-19,Hardware Repair,8886,Completed
+M00025,T0063,2026-02-19,Hardware Repair,33841,Pending
+M00026,T0067,2026-03-12,Capacity Upgrade,35672,Completed
+M00027,T0068,2026-02-06,Software Update,48678,Completed
+M00028,T0071,2026-03-19,Power Repair,47529,Pending
+M00029,T0072,2026-02-16,Power Repair,34294,Completed
+M00030,T0073,2026-03-04,Capacity Upgrade,11787,Completed
+M00031,T0076,2026-03-25,Preventive,8717,Completed
+M00032,T0080,2026-02-08,Preventive,22889,Completed
+M00033,T0082,2026-03-08,Preventive,31869,Pending
+M00034,T0083,2026-01-22,Software Update,9428,Pending
+M00035,T0086,2026-03-06,Software Update,43903,Completed
+M00036,T0091,2026-03-02,Power Repair,38645,Pending
+M00037,T0092,2026-02-20,Software Update,19241,Completed
+M00038,T0093,2026-01-27,Preventive,15973,Completed
+M00039,T0094,2026-01-29,Hardware Repair,7893,Pending
+M00040,T0096,2026-01-11,Hardware Repair,20711,Pending
+M00041,T0099,2026-03-06,Preventive,20591,Pending
+M00042,T0104,2026-01-09,Preventive,43178,Pending
+M00043,T0105,2026-03-21,Power Repair,48857,Completed
+M00044,T0106,2026-03-26,Software Update,38278,Pending
+M00045,T0107,2026-03-19,Hardware Repair,28056,Pending
+M00046,T0108,2026-02-06,Capacity Upgrade,7348,Completed
+M00047,T0109,2026-03-14,Power Repair,16203,Completed
+M00048,T0113,2026-01-09,Preventive,20283,Completed
+M00049,T0114,2026-02-17,Capacity Upgrade,49052,Pending
+M00050,T0120,2026-03-02,Hardware Repair,38076,Pending
+M00051,T0121,2026-02-26,Power Repair,14651,Pending
+M00052,T0122,2026-01-02,Capacity Upgrade,30917,Pending
+M00053,T0123,2026-03-26,Software Update,19729,Completed
+M00054,T0126,2026-03-30,Preventive,30776,Pending
+M00055,T0128,2026-01-22,Hardware Repair,22233,Completed
+M00056,T0129,2026-03-01,Software Update,25937,Completed
+M00057,T0130,2026-01-12,Hardware Repair,24502,Pending
+M00058,T0135,2026-01-08,Hardware Repair,35105,Completed
+M00059,T0143,2026-03-04,Software Update,32961,Pending
+M00060,T0150,2026-01-26,Hardware Repair,6587,Completed
+M00061,T0165,2026-03-06,Power Repair,12442,Completed
+M00062,T0167,2026-01-31,Preventive,12953,Pending
+M00063,T0171,2026-03-15,Software Update,36392,Completed
+M00064,T0173,2026-01-17,Preventive,5787,Pending
+M00065,T0176,2026-03-17,Software Update,38705,Pending
+M00066,T0177,2026-02-11,Capacity Upgrade,12799,Completed
+M00067,T0179,2026-01-13,Power Repair,26780,Completed
+M00068,T0181,2026-02-08,Hardware Repair,12835,Pending
+M00069,T0184,2026-02-12,Hardware Repair,20170,Pending
+M00070,T0186,2026-01-30,Capacity Upgrade,28326,Pending
+M00071,T0191,2026-03-19,Hardware Repair,42491,Completed
+M00072,T0192,2026-01-02,Capacity Upgrade,38767,Completed
+M00073,T0193,2026-02-03,Capacity Upgrade,28981,Completed
+M00074,T0195,2026-02-08,Capacity Upgrade,16963,Completed
+M00075,T0198,2026-01-10,Preventive,32772,Completed
+M00076,T0199,2026-03-17,Software Update,47761,Pending
+M00077,T0203,2026-02-02,Power Repair,33787,Pending
+M00078,T0204,2026-02-05,Capacity Upgrade,43089,Completed
+M00079,T0205,2026-01-07,Power Repair,8796,Completed
+M00080,T0206,2026-01-18,Software Update,37289,Completed
+M00081,T0207,2026-02-06,Preventive,44719,Completed
+M00082,T0211,2026-02-02,Hardware Repair,29926,Pending
+M00083,T0214,2026-03-30,Hardware Repair,37310,Pending
+M00084,T0216,2026-01-10,Power Repair,38049,Pending
+M00085,T0220,2026-03-04,Hardware Repair,46117,Pending
+M00086,T0222,2026-01-10,Preventive,18401,Pending
+M00087,T0224,2026-03-27,Power Repair,12607,Completed
+M00088,T0225,2026-01-16,Hardware Repair,41053,Pending
+M00089,T0226,2026-02-19,Hardware Repair,15963,Completed
+M00090,T0227,2026-02-20,Software Update,46007,Pending
+M00091,T0229,2026-03-26,Software Update,44857,Completed
+M00092,T0231,2026-03-20,Hardware Repair,27735,Completed
+M00093,T0232,2026-01-29,Hardware Repair,16228,Pending
+M00094,T0233,2026-03-10,Power Repair,29226,Pending
+M00095,T0235,2026-01-17,Preventive,18173,Completed
+M00096,T0236,2026-03-11,Capacity Upgrade,19196,Pending
+M00097,T0238,2026-03-23,Preventive,11448,Pending
+M00098,T0239,2026-03-19,Preventive,48160,Completed
+M00099,T0240,2026-01-05,Power Repair,19579,Completed
+M00100,T0241,2026-03-22,Preventive,35441,Completed
+M00101,T0244,2026-01-03,Capacity Upgrade,21367,Completed
+M00102,T0249,2026-02-10,Preventive,24557,Pending
+M00103,T0250,2026-03-28,Power Repair,18439,Pending
+M00104,T0251,2026-02-10,Power Repair,5953,Completed
+M00105,T0254,2026-02-05,Software Update,5385,Completed
+M00106,T0255,2026-02-07,Power Repair,34417,Completed
+M00107,T0259,2026-01-24,Capacity Upgrade,21678,Pending
+M00108,T0261,2026-01-05,Software Update,12159,Completed
+M00109,T0265,2026-02-01,Software Update,10917,Completed
+M00110,T0271,2026-02-11,Software Update,31319,Pending
+M00111,T0272,2026-01-21,Software Update,27998,Pending
+M00112,T0275,2026-01-22,Software Update,48413,Pending
+M00113,T0277,2026-03-21,Software Update,8513,Pending
+M00114,T0278,2026-03-26,Hardware Repair,30515,Pending
+M00115,T0282,2026-01-03,Hardware Repair,20154,Pending
+M00116,T0283,2026-02-22,Hardware Repair,5119,Pending
+M00117,T0287,2026-02-26,Preventive,11808,Pending
+M00118,T0288,2026-02-09,Power Repair,15679,Completed
+M00119,T0289,2026-02-20,Hardware Repair,8012,Completed
+M00120,T0290,2026-02-25,Capacity Upgrade,36736,Completed
+M00121,T0293,2026-02-24,Capacity Upgrade,15053,Completed
+M00122,T0294,2026-01-12,Power Repair,37902,Pending
+M00123,T0298,2026-03-31,Hardware Repair,34456,Pending
+M00124,T0303,2026-01-13,Preventive,27897,Completed
+M00125,T0307,2026-03-18,Hardware Repair,26665,Completed
+M00126,T0309,2026-01-08,Power Repair,13734,Pending
+M00127,T0312,2026-02-27,Power Repair,20698,Pending
+M00128,T0315,2026-03-02,Hardware Repair,16972,Completed
+M00129,T0318,2026-01-11,Capacity Upgrade,6481,Completed
+M00130,T0319,2026-02-06,Power Repair,31229,Pending
+M00131,T0322,2026-02-10,Preventive,17679,Completed
+M00132,T0325,2026-02-01,Preventive,39307,Pending
+M00133,T0326,2026-02-22,Power Repair,26672,Completed
+M00134,T0332,2026-02-21,Preventive,18644,Pending
+M00135,T0333,2026-03-19,Power Repair,35991,Completed
+M00136,T0335,2026-03-11,Preventive,10525,Completed
+M00137,T0342,2026-01-05,Hardware Repair,9173,Pending
+M00138,T0345,2026-03-04,Capacity Upgrade,44027,Pending
+M00139,T0351,2026-01-24,Preventive,25451,Completed
+M00140,T0352,2026-03-01,Capacity Upgrade,37999,Completed
+M00141,T0358,2026-03-24,Preventive,11125,Completed
+M00142,T0364,2026-01-05,Hardware Repair,31880,Completed
+M00143,T0365,2026-03-14,Hardware Repair,29131,Pending
+M00144,T0368,2026-03-14,Software Update,34837,Pending
+M00145,T0369,2026-03-30,Preventive,45573,Completed
+M00146,T0371,2026-01-06,Preventive,7221,Completed
+M00147,T0374,2026-01-10,Hardware Repair,6994,Pending
+M00148,T0375,2026-01-01,Preventive,14803,Completed
+M00149,T0376,2026-03-04,Preventive,6190,Completed
+M00150,T0379,2026-01-19,Software Update,9731,Pending
+M00151,T0381,2026-02-03,Software Update,11067,Completed
+M00152,T0382,2026-03-10,Power Repair,38214,Completed
+M00153,T0383,2026-03-12,Capacity Upgrade,7050,Completed
+M00154,T0386,2026-02-25,Capacity Upgrade,20430,Pending
+M00155,T0389,2026-02-19,Hardware Repair,35930,Pending
+M00156,T0392,2026-03-28,Software Update,47362,Pending
+M00157,T0393,2026-01-17,Hardware Repair,19371,Pending
+M00158,T0394,2026-03-28,Software Update,8432,Completed
+M00159,T0395,2026-02-21,Preventive,27622,Pending
+M00160,T0398,2026-01-09,Power Repair,46352,Pending
+M00161,T0401,2026-01-30,Power Repair,13642,Pending
+M00162,T0403,2026-03-29,Hardware Repair,36544,Completed
+M00163,T0405,2026-02-16,Software Update,36353,Completed
+M00164,T0407,2026-01-13,Preventive,16283,Pending
+M00165,T0412,2026-03-20,Hardware Repair,30814,Pending
+M00166,T0417,2026-03-07,Software Update,9590,Completed
+M00167,T0422,2026-01-19,Capacity Upgrade,48075,Completed
+M00168,T0430,2026-03-19,Capacity Upgrade,31651,Pending
+M00169,T0436,2026-03-04,Software Update,16776,Pending
+M00170,T0437,2026-01-29,Capacity Upgrade,46694,Completed
+M00171,T0438,2026-03-28,Preventive,29622,Pending
+M00172,T0440,2026-01-05,Power Repair,23558,Pending
+M00173,T0442,2026-01-23,Hardware Repair,23327,Pending
+M00174,T0443,2026-02-05,Capacity Upgrade,34939,Pending
+M00175,T0444,2026-01-12,Software Update,27082,Pending
+M00176,T0445,2026-02-25,Software Update,17313,Pending
+M00177,T0446,2026-03-13,Capacity Upgrade,38842,Pending
+M00178,T0447,2026-01-02,Preventive,8174,Completed
+M00179,T0448,2026-01-15,Capacity Upgrade,11168,Completed
+M00180,T0450,2026-02-14,Preventive,22955,Completed
+M00181,T0451,2026-02-11,Preventive,7188,Pending
+M00182,T0452,2026-03-14,Preventive,37845,Completed
+M00183,T0453,2026-01-18,Software Update,44531,Pending
+M00184,T0459,2026-01-20,Capacity Upgrade,29291,Pending
+M00185,T0461,2026-02-19,Preventive,49378,Pending
+M00186,T0465,2026-03-08,Power Repair,22283,Pending
+M00187,T0472,2026-01-29,Software Update,33979,Completed
+M00188,T0474,2026-03-20,Software Update,41985,Pending
+M00189,T0477,2026-01-17,Capacity Upgrade,23141,Pending
+M00190,T0479,2026-03-24,Software Update,33732,Completed
+M00191,T0481,2026-03-26,Software Update,23552,Pending
+M00192,T0483,2026-02-03,Hardware Repair,41538,Completed
+M00193,T0484,2026-01-17,Hardware Repair,44277,Pending
+M00194,T0487,2026-01-25,Power Repair,24676,Completed
+M00195,T0489,2026-03-15,Preventive,29445,Completed
+M00196,T0490,2026-02-01,Hardware Repair,42461,Pending
+M00197,T0491,2026-03-29,Software Update,48578,Pending
+M00198,T0492,2026-02-17,Capacity Upgrade,6195,Completed
+M00199,T0493,2026-02-14,Hardware Repair,14540,Completed
+M00200,T0494,2026-03-05,Software Update,49019,Completed
+M00201,T0495,2026-03-10,Power Repair,27831,Pending
+M00202,T0497,2026-02-21,Hardware Repair,35975,Completed
+M00203,T0499,2026-03-28,Power Repair,35073,Pending
